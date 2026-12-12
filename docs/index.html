@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¿Cuánto deporte se practica en México? · Tablero MOPRADEF 2013–2025</title>
+  <meta name="description" content="Tablero de datos abiertos y verificables sobre la práctica deportiva y el ejercicio físico en México, basado en el MOPRADEF de INEGI (2013–2025).">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <h1>¿Cuánto deporte se practica en México?</h1>
+  <p>Tablero con datos abiertos y verificables del <strong>Módulo de Práctica Deportiva y Ejercicio Físico (MOPRADEF)</strong> de INEGI, 2013–2025. Pensado para asociaciones deportivas, ligas, gobiernos locales y cualquier persona que quiera conocer el nivel de actividad física de la población.</p>
+  <div class="badges">
+    <span class="badge">Fuente oficial: INEGI</span>
+    <span class="badge">13 levantamientos (2013–2025)</span>
+    <span class="badge">Cifras validadas contra tabulados oficiales</span>
+    <span class="badge" id="badge-gen">Actualizado: —</span>
+  </div>
+</header>
+
+<main>
+  <div class="filters" role="region" aria-label="Filtros">
+    <label>Año para los desgloses (microdatos)
+      <select id="f-year" aria-label="Año"></select>
+    </label>
+    <span class="spacer"></span>
+    <a class="btn" href="data/indicadores.csv" download>Descargar datos (CSV)</a>
+    <button id="theme" type="button" aria-label="Cambiar tema claro/oscuro">◐ Tema</button>
+  </div>
+
+  <section id="resumen">
+    <h2>Resumen 2025</h2>
+    <p class="lead">Cifras oficiales más recientes. En 2025 INEGI amplió la encuesta a todo el país y a personas de 12 años y más; para comparar con años anteriores se usa el <em>agregado urbano de 32 ciudades, población de 18 años y más</em>.</p>
+    <div class="tiles" id="tiles"></div>
+  </section>
+
+  <section id="tendencia">
+    <h2>Tendencia 2013–2025</h2>
+    <p class="lead">Porcentaje de la población de 18 años y más (32 ciudades) que practica deporte o ejercicio físico en su tiempo libre. La banda sombreada es el intervalo de confianza al 90%.</p>
+    <div class="card">
+      <div class="controls seg" id="trend-mode" role="group" aria-label="Serie">
+        <button type="button" data-v="total" aria-pressed="true">Total y nivel suficiente</button>
+        <button type="button" data-v="sexo" aria-pressed="false">Mujeres vs. hombres</button>
+      </div>
+      <div class="legend" id="trend-legend"></div>
+      <div id="trend-chart"></div>
+      <p class="foot">2013–2024: estimación propia con microdatos (coincide con los tabulados de INEGI). 2025: tabulado oficial; se levantó en junio y con cuestionario renovado, por lo que la comparación con años anteriores debe tomarse con cautela.</p>
+      <details class="table" id="trend-table"><summary>Ver tabla</summary></details>
+    </div>
+  </section>
+
+  <section id="brechas">
+    <h2>¿Quiénes practican? Brechas</h2>
+    <p class="lead">Porcentaje de población activa físicamente según características de la persona, año seleccionado arriba. Las líneas horizontales en cada barra muestran el intervalo de confianza al 90%: si dos intervalos se traslapan mucho, la diferencia puede no ser significativa.</p>
+    <div class="grid2">
+      <div class="card"><h3>Por sexo</h3><p class="sub">% activos físicamente</p><div id="gap-sexo"></div><details class="table"><summary>Ver tabla</summary></details></div>
+      <div class="card"><h3>Por grupo de edad</h3><p class="sub">% activos físicamente</p><div id="gap-edad"></div><details class="table"><summary>Ver tabla</summary></details></div>
+      <div class="card"><h3>Por escolaridad</h3><p class="sub">% activos físicamente</p><div id="gap-esc"></div><details class="table"><summary>Ver tabla</summary></details></div>
+      <div class="card"><h3>Nivel de suficiencia entre quienes practican</h3><p class="sub">Suficiente = al menos 3 días y 150 min (moderada) o 75 min (vigorosa) a la semana, criterio OMS</p><div id="suf"></div><details class="table"><summary>Ver tabla</summary></details></div>
+    </div>
+  </section>
+
+  <section id="barreras">
+    <h2>¿Por qué no practican?</h2>
+    <p class="lead">Razones principales de la población inactiva. Información clave para diseñar programas: horarios, instalaciones, costo o motivación.</p>
+    <div class="grid2">
+      <div class="card"><h3>Abandonaron la práctica</h3><p class="sub">Razón principal, % de inactivos que alguna vez practicaron</p><div class="legend" data-sexlegend></div><div id="bar-abandono"></div><details class="table"><summary>Ver tabla</summary></details></div>
+      <div class="card"><h3>Nunca han practicado</h3><p class="sub">Razón principal, % de inactivos que nunca practicaron</p><div class="legend" data-sexlegend></div><div id="bar-nunca"></div><details class="table"><summary>Ver tabla</summary></details></div>
+      <div class="card"><h3>¿Qué necesitarían para empezar?</h3><p class="sub">% de la población inactiva</p><div id="bar-necesita"></div><details class="table"><summary>Ver tabla</summary></details></div>
+      <div class="card"><h3>Antecedente de práctica</h3><p class="sub">% de la población inactiva</p><div id="bar-antecedente"></div><details class="table"><summary>Ver tabla</summary></details></div>
+    </div>
+  </section>
+
+  <section id="practica">
+    <h2>¿Cómo, dónde y por qué practican?</h2>
+    <p class="lead">Características de la población activa físicamente.</p>
+    <div class="grid2">
+      <div class="card"><h3>Motivo principal</h3><p class="sub">% de activos</p><div class="legend" data-sexlegend></div><div id="bar-motivo"></div><details class="table"><summary>Ver tabla</summary></details></div>
+      <div class="card"><h3>Lugar de práctica</h3><p class="sub">% de activos</p><div class="legend" data-sexlegend></div><div id="bar-lugar"></div><details class="table"><summary>Ver tabla</summary></details></div>
+      <div class="card"><h3>Principal influencia para practicar</h3><p class="sub">% de activos</p><div id="bar-influencia"></div><details class="table"><summary>Ver tabla</summary></details></div>
+      <div class="card"><h3>Instalaciones públicas en la colonia</h3><p class="sub">% de activos que reporta instalaciones y su condición</p><div id="bar-inst"></div><details class="table"><summary>Ver tabla</summary></details></div>
+    </div>
+  </section>
+
+  <section id="nacional">
+    <h2>Panorama nacional 2025 (12 años y más)</h2>
+    <p class="lead">Primer levantamiento con cobertura nacional e incluyendo adolescentes. También mide por primera vez la actividad física en <em>tiempo comprometido</em> (trabajo, escuela u hogar). Cifras de los tabulados oficiales de INEGI.</p>
+    <div class="grid2">
+      <div class="card"><h3>Activos en tiempo libre por edad y sexo</h3><p class="sub">% de la población de cada grupo</p><div class="legend" data-sexlegend></div><div id="nac-edad"></div><details class="table"><summary>Ver tabla</summary></details></div>
+      <div class="card"><h3>Razón principal de inactividad por sexo</h3><p class="sub">% de la población inactiva en tiempo libre</p><div class="legend" data-sexlegend></div><div id="nac-razones"></div><details class="table"><summary>Ver tabla</summary></details></div>
+      <div class="card"><h3>Tiempo libre vs. tiempo libre o comprometido</h3><p class="sub">% activos físicamente</p><div class="legend" id="nac-tc-legend"></div><div id="nac-tc"></div><details class="table"><summary>Ver tabla</summary></details></div>
+      <div class="card"><h3>Condición de las instalaciones públicas</h3><p class="sub">% de quienes tienen instalaciones en su colonia</p><div id="nac-inst"></div><details class="table"><summary>Ver tabla</summary></details></div>
+    </div>
+  </section>
+
+  <section id="hallazgos">
+    <h2>Hallazgos clave para asociaciones deportivas</h2>
+    <div class="findings" id="findings"></div>
+  </section>
+
+  <section id="fuentes" class="sources">
+    <h2>Fuentes y metodología</h2>
+    <p class="lead">Análisis estadístico completo (modelo logístico, brechas, validación): <a href="analisis.html">ver notebook</a>. Todo es reproducible: el código descarga los archivos de INEGI, registra su huella SHA-256 y recalcula cada cifra. Repositorio: <a href="https://github.com/JoseRoberto2207/deporte-mexico-datos">github.com/JoseRoberto2207/deporte-mexico-datos</a>.</p>
+    <div class="callout">
+      <p><strong>Definiciones (INEGI / OMS).</strong> <em>Activo físicamente</em>: practica deporte o ejercicio físico en su tiempo libre. <em>Nivel suficiente</em>: la semana pasada practicó al menos 3 días y acumuló ≥150 min de intensidad moderada o ≥75 min vigorosa (12–17 años: 180 / 90 min, solo 2025).</p>
+      <p><strong>Cobertura.</strong> 2013–2024: agregado urbano de 32 ciudades de 100 mil y más habitantes, 18 años y más, levantado en noviembre (2024: oct–nov). 2025: nacional, 12 años y más, levantado en junio, con cuestionario renovado. No hay representatividad por estado.</p>
+      <p><strong>Precisión.</strong> Intervalos de confianza al 90% por linealización de Taylor con estratos y UPM (2020–2024). 2013–2019 no publican variables de diseño; su error se aproxima con el efecto de diseño promedio de 2020–2024 (para 2019 da 1.35 pp vs. 1.42 pp oficial).</p>
+      <p><strong>2025.</strong> Los microdatos públicos 2025 reproducen la población total de los tabulados, pero no el porcentaje de población activa; por transparencia, 2025 se presenta solo con las cifras de los tabulados oficiales.</p>
+    </div>
+    <h3 style="margin-top:20px">Archivos utilizados</h3>
+    <div style="overflow-x:auto"><table id="src-table"><thead><tr><th>Archivo</th><th>URL oficial</th><th>SHA-256 (inicio)</th></tr></thead><tbody></tbody></table></div>
+  </section>
+</main>
+<footer>
+  Elaborado con datos abiertos de INEGI (Términos de libre uso: <a href="https://www.inegi.org.mx/inegi/terminos.html">inegi.org.mx/inegi/terminos.html</a>). Las estimaciones a partir de microdatos son propias y no constituyen cifras oficiales de INEGI, salvo donde se indica. Proyecto de ciencia de datos de código abierto.
+</footer>
+<div class="tooltip" id="tooltip" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

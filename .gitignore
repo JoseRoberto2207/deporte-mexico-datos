@@ -1,0 +1,8 @@
+# Insumos descargados: se regeneran con `make data` (ver data/raw/manifest.json)
+data/raw/*
+!data/raw/manifest.json
+data/extracted/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
