@@ -1,0 +1,87 @@
+{
+  "mopradef_2013_csv.zip": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/datosabiertos/conjunto_de_datos_mopradef_2013_csv.zip",
+    "descargado": "2026-12-12",
+    "sha256": "ce6c7ac5c95d01577942eda9e61e8338f400a73caa48237345248c68facc6316"
+  },
+  "mopradef_2014_csv.zip": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/datosabiertos/conjunto_de_datos_mopradef_2014_csv.zip",
+    "descargado": "2026-12-12",
+    "sha256": "899bbd12bdf1339f1707c14f62036c10e68d799c9a32bf865bd2969de54dcc74"
+  },
+  "mopradef_2015_csv.zip": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/datosabiertos/conjunto_de_datos_mopradef_2015_csv.zip",
+    "descargado": "2026-12-12",
+    "sha256": "1308c8780a94126ccf4d05925b9a0c2f5791b3ea6882f8cc1b561f49618ace64"
+  },
+  "mopradef_2016_csv.zip": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/datosabiertos/conjunto_de_datos_mopradef_2016_csv.zip",
+    "descargado": "2026-12-12",
+    "sha256": "958c07a3957c8490cf5b9e02d5c9420fbd90881afb04a7e7498b9029e88d3a29"
+  },
+  "mopradef_2017_csv.zip": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/datosabiertos/conjunto_de_datos_mopradef_2017_csv.zip",
+    "descargado": "2026-12-12",
+    "sha256": "a82a29d20e8eeb650488f230c0e9a7049170093c2f1a52f84e89c71a425706dd"
+  },
+  "mopradef_2018_csv.zip": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/datosabiertos/conjunto_de_datos_mopradef_2018_csv.zip",
+    "descargado": "2026-12-12",
+    "sha256": "802cff547fc57943aedddc6e8c41b408ab4c5428466325e8323370bb519cd230"
+  },
+  "mopradef_2019_csv.zip": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/datosabiertos/conjunto_de_datos_mopradef_2019_csv.zip",
+    "descargado": "2026-12-12",
+    "sha256": "16fba940e82b03aaa454c78ffbc872709d7bfa5f959eb6d68139909674efb60d"
+  },
+  "mopradef_2020_csv.zip": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/datosabiertos/conjunto_de_datos_mopradef_2020_csv.zip",
+    "descargado": "2026-12-12",
+    "sha256": "24862fa5064e13e04615aa242608c8f5b35c576c2bb3ffbcefe93b0a6b6fe583"
+  },
+  "mopradef_2021_csv.zip": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/datosabiertos/conjunto_de_datos_mopradef_2021_csv.zip",
+    "descargado": "2026-12-12",
+    "sha256": "1d5f3d8c5aaa99ce525c6d4cee2d7d6ad79e60dc4ff54747b3e6012b1bef2017"
+  },
+  "mopradef_2022_csv.zip": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/datosabiertos/conjunto_de_datos_mopradef_2022_csv.zip",
+    "descargado": "2026-12-12",
+    "sha256": "93a0a0064bcc01402c69c11aedb055f79c3116efb70a41bd28cdc4ed7033e138"
+  },
+  "mopradef_2023_csv.zip": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/datosabiertos/conjunto_de_datos_mopradef_2023_csv.zip",
+    "descargado": "2026-12-12",
+    "sha256": "661d32f5749ca3281c977d7f8066d7c0924681ef001b697529320bc0bf026d3b"
+  },
+  "mopradef_2024_csv.zip": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/datosabiertos/conjunto_de_datos_mopradef_2024_csv.zip",
+    "descargado": "2026-12-12",
+    "sha256": "bf954779a43a2df0e1097550a20c02aa0a24f019f54100659f0146e43362c3ef"
+  },
+  "mopradef_2025_csv.zip": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/datosabiertos/conjunto_de_datos_mopradef_2025_csv.zip",
+    "descargado": "2026-12-12",
+    "sha256": "3f25b08be16163d9535f7cab4471a8e0cb3f53ca20eaa9eeb4e41fc48c4b66ee"
+  },
+  "tabulados_mopradef_2025_xlsx.zip": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/tabulados/tabulados_mopradef_2025_xlsx.zip",
+    "descargado": "2026-12-12",
+    "sha256": "8ee57697386310b1cdfe8441e5c70a282b4bc0d7c0aaa715211afa41d177af3a"
+  },
+  "tabulados_mopradef_2024_xlsx.zip": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/tabulados/tabulados_mopradef_2024_xlsx.zip",
+    "descargado": "2026-12-12",
+    "sha256": "7d6a54a0e08e74fc0242202d4c552332d1a47a9a0b0d1ccf134927a53778d954"
+  },
+  "tabulados_mopradef_nov_2019.xlsx": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/tabulados/tabulados_mopradef_nov_2019.xlsx",
+    "descargado": "2026-12-12",
+    "sha256": "e2158248904c4ea34240d5918776680cd9f126fea6ff525715d0b88fde78b4c8"
+  },
+  "tabulados_mopradef_nov_2016.xlsx": {
+    "url": "https://www.inegi.org.mx/contenidos/programas/mopradef/tabulados/tabulados_mopradef_nov_2016.xlsx",
+    "descargado": "2026-12-12",
+    "sha256": "a0c018b204ff659a78d982f3e3829dd03407970f37ba33c51db49a91f7d24c6b"
+  }
+}
