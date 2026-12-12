@@ -72,7 +72,7 @@ tests/          validación contra INEGI
 
 ## Publicar el tablero
 
-En GitHub: **Settings → Pages → Source: Deploy from a branch → `main` / `/docs`**. El tablero no tiene dependencias externas: funciona sin conexión a CDNs y puede proyectarse o imprimirse.
+En GitHub: **Settings → Pages → Source: Deploy from a branch → `main`**, con carpeta `/docs` (recomendado) o `/ (root)`: ambas funcionan, porque `index.html` y `analisis.html` en la raíz redirigen a `docs/`. El tablero no tiene dependencias externas: funciona sin conexión a CDNs y puede proyectarse o imprimirse.
 
 ## Próximos pasos
 
